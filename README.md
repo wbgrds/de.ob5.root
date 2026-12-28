@@ -1,25 +1,5 @@
-# WEBGUARDS Website
+# ob5.de
 
-Moderne statische Website für WEBGUARDS UG. Gebaut mit HTML, CSS und JavaScript.
-
-Deployed via GitHub Pages.
-
-## Features
-
-- Responsives Design
-- Modern & Clean
-- No external dependencies
-- SEO optimiert
-
-## Lokal testen
-
-```bash
-python3 -m http.server 8000
-```
-
-Öffne dann http://localhost:8000
-
-## License
-
-© 2025 WEBGUARDS UG
- 
+Landingpage für ausgewählte Seiten unter ob5.de (Stil wie termin.ob5.dev / cal.com, Logo OB5.DE).
+Statisch, GitHub Pages über Workflow `deploy.yml`. Alte Unterseiten (/impressum, /datenschutz, /agb, /urheberrecht) leiten weiter.
+Die frühere Sipgate-Seite liegt in `wbgrds/de.ob5.sipgate` (sipgate.ob5.de).
